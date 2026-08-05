@@ -6,7 +6,7 @@ Machine Learning researcher and developer from Assam, India, with a background i
 
 ---
 
-## Profile Summary
+## Profile Summary 
 - Strong foundation in Machine Learning and Computer Vision  
 - Experience in real-time video analytics and anomaly detection  
 - Interest in deploying production-ready AI systems  
